@@ -1,0 +1,1 @@
+SEND_BUTTON_XPATH = '//*[@id="main"]/footer/div[1]/div/span/div/div[2]/div/div[4]/button/span'
